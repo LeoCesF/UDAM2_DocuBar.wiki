@@ -1,4 +1,6 @@
-# Soporte
+# Soporte y Contactos
+
+## Soporte
 
 ***
 
@@ -8,5 +10,8 @@ Quieres dejar tú feedback :octocat: : https://github.com/LeoCesF/UDAM2_DocuBar
 
 ***
 
+## Contacto
+
+***
 Contacto directo 📬 : leo.cesfra.goso@gmail.com 
 
