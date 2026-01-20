@@ -1,1 +1,12 @@
-Welcome to the UDAM2_DocuBar wiki!
+# Portada
+
+***
+
+## Información del proyecto:
+* Desarrollado por: Leo Ces Fragoso
+* Contacto vía email: leo.cesfra.goso@gmail.com
+* Versión del proyecto: 1.0
+* Fecha de producción: 18/01/2026
+* Proyecto creado para IES Fernando Wirtz - UDAM2 Desarrollo de Interfaces
+
+***
