@@ -12,9 +12,9 @@
 ***
 
 ## Índice
-- 1.Manual de usuario
-- 2.Preguntas frecuentes
-- 3.Contacto y soporte
+1. Manual de usuario
+2. Preguntas frecuentes
+3. Contacto y soporte
 
 ***
 ## Contenido extra
