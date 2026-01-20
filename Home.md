@@ -13,4 +13,10 @@
 
 ## Índice
 _1.Manual de usuario
-2._ 
+ 2.Preguntas frecuentes
+ 3.Contacto y soporte_ 
+
+***
+## Contenido extra
+* Guía de despliegue en distintas plataformas
+* Feedback recibido
