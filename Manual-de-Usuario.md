@@ -24,3 +24,5 @@ El recorrido de la aplicación será el Siguiente
 
 La pantalla principal es lo primero que veremos nada más abrir la aplicación
 En esta se muestra una lista de mesas con productos
+<img width="410" height="868" alt="image" src="https://github.com/user-attachments/assets/bf205c9c-aacf-46d9-af11-c7cb70e482f2" />
+
