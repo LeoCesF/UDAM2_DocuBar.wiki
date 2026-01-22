@@ -1,4 +1,4 @@
-# 🏠 Portada del Proyecto
+# Portada del Proyecto
 
 Bienvenido a la documentación oficial. Este espacio centraliza toda la información técnica, manuales de uso y recursos de soporte para el correcto funcionamiento y despliegue de la aplicación.
 
