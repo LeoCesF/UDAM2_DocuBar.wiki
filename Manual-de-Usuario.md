@@ -23,6 +23,26 @@ El recorrido de la aplicación será el Siguiente
 ## 1 Pantalla principal
 
 La pantalla principal es lo primero que veremos nada más abrir la aplicación
-En esta se muestra una lista de mesas con productos
-<img width="410" height="868" alt="image" src="https://github.com/user-attachments/assets/bf205c9c-aacf-46d9-af11-c7cb70e482f2" />
+En esta se muestra una lista con las mesas existentes y con el número de productos pedidos, además de el precio final
 
+La funcionalidad principal de esta pantalla es hacer un resumen de las mesas ocupadas, además que es la que te permite acceder a la vista
+de creación de pedido
+
+## 2 Pantalla Creación de pedido
+
+En esta pantalla lo primero que saldrá es un cuadro de texto, debajo de este encontraremos una caja vacía con el texto " No hay productos selecionados", debajo sale un contenedor con el precio total. Debajo de este salen 4 botones, 2 de ellos están activos que son el de añadir producto y el de cancelar, los otros dos, el de ver resumen y guardar estarán deshabilitados
+
+El funcionamiento es sencilo, nada más entrar habrá que insertar el número de la mesa del cual queremos registrar un producto, a continuación navegaremos a la pantalla de Selección de productos, una vez seleccionados los productos serán visibles dónde antes estaba el texto de "No hay productos seleccionados", además el total estimado se modificará mostrando el total actual.
+Los 2 botones que estaban desactivados, ahora pasarán a estar activados. Si selecciones el botón "Ver Resumen", nos llevará a una nueva pantalla. Si le damos a guardar, por el contrario guardará el pedido y nos llevará de nuevo a la vista principal
+
+## 3 Pantalla de Selección de productos
+
+En esta pantalla, nada más entrar veremos una lista con todos los productos con los que contamos, además contamos con 2 botones, el botón de cancelar que nos devuelve a la pantalla anterior o el de Guardar, que guardará los productos seleccionados y nos devolverá a la vista de Creación del nuevo pedido
+
+Su funcionamiento es sencillo bastará con tocar encima de uno de los productos para que podamos aumentar o disminuir el contador de un producto, además sabemos que estaremos seleccionando dicho producto por el cambio del color del texto y el reborde verde que se mostrará, haciéndolo fácil de distinguir por el usuario. Una vez seleccionado los productos, volveremos a la vista de Creación de pedido a terminar de gestionar el pedido
+
+## 4 Pantalla de Vista de resumen
+
+En esta pantalla lo primero que se ve es nombre de la mesa y la cantidad de productos que contiene, en la sección de abajo se especifican los productos, la cantidad y el precio del producto y a la derecha el precio total de ese producto. Abajo se verá el total de todo el pedido de la mesa. Por último esta el botón de volver que te permitirá volver a la Creación del pedido
+
+El único funcionamiento de esta vista es ver un resumen de la selección de productos para corroborar que todo este en orden y no falte nada antes de guardar el pedido, así en caso de que haya alguna errata o falte algo, es posible modificar el pedido
