@@ -1,4 +1,4 @@
-# 🤝 Contacto y Soporte
+# Contacto y Soporte
 
 Estamos aquí para ayudarte. Si estás experimentando problemas técnicos, tienes sugerencias para mejorar la aplicación o simplemente quieres ponerte en contacto con el desarrollador, utiliza los canales que detallamos a continuación.
 
