@@ -11,7 +11,7 @@ Detalles técnicos y administrativos del desarrollo:
 * **💻 Desarrollado por:** Leo Ces Fragoso
 * **📧 Contacto:** `leo.cesfra.goso@gmail.com`
 * **🏷️ Versión del proyecto:** 1.0
-* **📅 Fecha de producción:** 18/01/2026
+* **📅 Fecha de producción:** 19/01/2026
 * **🏫 Contexto Académico:** IES Fernando Wirtz - UDAM2 Desarrollo de Interfaces
 
 ---
