@@ -20,11 +20,11 @@ Detalles técnicos y administrativos del desarrollo:
 
 Accede rápidamente a las secciones principales de la documentación:
 
-1.  **📖 Manual de Usuario**
+1.  **[📖 Manual de Usuario](Manual-de-Usuario)**
     * *Guía paso a paso, flujos de trabajo y explicación de la interfaz.*
-2.  **📄 Preguntas Frecuentes**
+2.  **[📄 Preguntas Frecuentes](Preguntas-Frecuentes)**
     * *Resolución de dudas comunes y tips de uso.*
-3.  **⚙️ Contacto y Soporte**
+3.  **[⚙️ Contacto y Soporte](Contacto-y-Soporte)**
     * *Canales de comunicación, reporte de bugs y asistencia técnica.*
 
 ---
