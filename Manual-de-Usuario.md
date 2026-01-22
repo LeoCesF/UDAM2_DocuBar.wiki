@@ -1,55 +1,108 @@
-# Bienvenido al manual de usuario
-## Está es su guía para entender y desentrañar todas las dudas sobre está aplicación
+# 📖 Manual de Usuario
 
-El recorrido de la aplicación será el Siguiente
-1. Pantalla principal
- 1.1 Explicación de la UI
- 1.2 Funcionalidad
- 1.3 Ejemplos de usos
-2. Pantalla nuevo pedido
- 2.1 Explicación de la UI
- 2.2 Funcionalidad
- 2.3 Ejemplos de usos
-1. Pantalla selector de ingredientes
- 1.1 Explicación de la UI
- 1.2 Funcionalidad
- 1.3 Ejemplos de usos
-1. Pantalla vista resumen 
- 1.1 Explicación de la UI
- 1.2 Funcionalidad
- 1.3 Ejemplos de usos
+Bienvenido a la guía oficial de la aplicación. Este documento está diseñado para ayudarle a comprender el flujo de trabajo, resolver dudas y sacar el máximo provecho a todas las funcionalidades del sistema de gestión de pedidos.
 
-*** 
-## 1 Pantalla principal
+## 🗺️ Índice de Contenidos
+
+El recorrido de la aplicación se estructura en las siguientes secciones:
+
+1.  **[Pantalla Principal](#1-pantalla-principal)**
+    * Descripción de la Interfaz
+    * Funcionalidad y Flujo
+2.  **[Pantalla de Nuevo Pedido](#2-pantalla-creación-de-pedido)**
+    * Descripción de la Interfaz
+    * Flujo de Trabajo
+3.  **[Pantalla de Selección de Productos](#3-pantalla-de-selección-de-productos)**
+    * Descripción de la Interfaz
+    * Interacción y Selección
+4.  **[Pantalla de Vista Resumen](#4-pantalla-de-vista-de-resumen)**
+    * Descripción de la Interfaz
+    * Verificación de Datos
+
+---
+
+## 1. Pantalla Principal
+
 <img width="407" height="858" alt="app_home" src="https://github.com/user-attachments/assets/b7e2de6b-2498-4051-88da-e424f2b83889" />
 
-La pantalla principal es lo primero que veremos nada más abrir la aplicación
-En esta se muestra una lista con las mesas existentes y con el número de productos pedidos, además de el precio final
+Esta es la vista de inicio (Landing Screen) que aparece inmediatamente al abrir la aplicación. Su objetivo es ofrecer un panorama general del estado del restaurante.
 
-La funcionalidad principal de esta pantalla es hacer un resumen de las mesas ocupadas, además que es la que te permite acceder a la vista
-de creación de pedido
+### 📱 Explicación de la UI (Interfaz de Usuario)
+* **Listado de Mesas:** Muestra una lista dinámica de las mesas que tienen actividad actual.
+* **Detalles de Mesa:** Cada elemento de la lista indica el número de productos pedidos y el precio final acumulado hasta el momento.
+* **Botón de Acción:** Elemento principal para iniciar nuevas operaciones.
 
-## 2 Pantalla Creación de pedido
+### ⚙️ Funcionalidad
+La función principal de esta pantalla es actuar como un **Dashboard o Tablero de Control**. Permite visualizar rápidamente qué mesas están ocupadas y el volumen de venta actual. Además, sirve como punto de acceso para navegar hacia la vista de **Creación de pedido**.
+
+---
+
+## 2. Pantalla Creación de Pedido
+
 <img width="406" height="861" alt="app_nuevoPedidoVacio" src="https://github.com/user-attachments/assets/415b4e69-8fd3-4c35-8222-03849d7e0592" />
 
-En esta pantalla lo primero que saldrá es un cuadro de texto, debajo de este encontraremos una caja vacía con el texto " No hay productos selecionados", debajo sale un contenedor con el precio total. Debajo de este salen 4 botones, 2 de ellos están activos que son el de añadir producto y el de cancelar, los otros dos, el de ver resumen y guardar estarán deshabilitados
+Esta pantalla es el núcleo operativo para registrar nuevas comandas. Cuenta con estados dinámicos dependiendo de si se han seleccionado productos o no.
 
-El funcionamiento es sencilo, nada más entrar habrá que insertar el número de la mesa del cual queremos registrar un producto, a continuación navegaremos a la pantalla de Selección de productos, una vez seleccionados los productos serán visibles dónde antes estaba el texto de "No hay productos seleccionados", además el total estimado se modificará mostrando el total actual.
-Los 2 botones que estaban desactivados, ahora pasarán a estar activados. Si selecciones el botón "Ver Resumen", nos llevará a una nueva pantalla. Si le damos a guardar, por el contrario guardará el pedido y nos llevará de nuevo a la vista principal
-<img width="404" height="862" alt="app_nuevoPedidoHecho" src="https://github.com/user-attachments/assets/837fa03b-c423-46f3-be47-37adc5364c74" />
+### 📱 Explicación de la UI
+La interfaz se divide en tres bloques jerárquicos:
+1.  **Cabecera:** Campo de texto para introducir el número de mesa.
+2.  **Cuerpo:**
+    * *Estado Inicial:* Muestra una caja vacía con el mensaje *"No hay productos seleccionados"*.
+    * *Con Productos:* Muestra el listado de ítems añadidos.
+3.  **Pie de página:**
+    * Contenedor con el **Precio Total** estimado.
+    * **Botonera de Acción:**
+        * `Añadir Producto` y `Cancelar`: Siempre activos.
+        * `Ver Resumen` y `Guardar`: Deshabilitados por defecto (se activan al añadir productos).
 
-## 3 Pantalla de Selección de productos
+### ⚙️ Funcionalidad
+El flujo de trabajo es lineal e intuitivo:
+1.  **Identificación:** El usuario ingresa el número de mesa a registrar.
+2.  **Navegación:** Al pulsar **Añadir Producto**, la app redirige a la *Pantalla de Selección*.
+3.  **Actualización:** Al regresar con productos seleccionados, el mensaje de "vacío" desaparece y se listan los ítems. El precio total se recalcula automáticamente.
+4.  **Finalización:** Los botones `Ver Resumen` y `Guardar` se habilitan, permitiendo revisar la orden o guardarla directamente para volver al menú principal.
+
+> **Vista con productos cargados:**
+>
+> <img width="404" height="862" alt="app_nuevoPedidoHecho" src="https://github.com/user-attachments/assets/837fa03b-c423-46f3-be47-37adc5364c74" />
+
+---
+
+## 3. Pantalla de Selección de Productos
+
 <img width="405" height="862" alt="app_seleccionProductos" src="https://github.com/user-attachments/assets/41b4bbae-b9d7-4f8d-88cc-668b62b0772d" />
 
-En esta pantalla, nada más entrar veremos una lista con todos los productos con los que contamos, además contamos con 2 botones, el botón de cancelar que nos devuelve a la pantalla anterior o el de Guardar, que guardará los productos seleccionados y nos devolverá a la vista de Creación del nuevo pedido
+Aquí se encuentra el catálogo completo disponible para añadir a la comanda.
 
-Su funcionamiento es sencillo bastará con tocar encima de uno de los productos para que podamos aumentar o disminuir el contador de un producto, además sabemos que estaremos seleccionando dicho producto por el cambio del color del texto y el reborde verde que se mostrará, haciéndolo fácil de distinguir por el usuario. Una vez seleccionado los productos, volveremos a la vista de Creación de pedido a terminar de gestionar el pedido
+### 📱 Explicación de la UI
+* **Lista de Catálogo:** Scroll vertical con todos los productos disponibles.
+* **Indicadores Visuales:** Los productos seleccionados se resaltan con un cambio de color en el texto y un **borde verde** distintivo.
+* **Controles de Navegación:** Botones para `Cancelar` (descartar cambios) o `Guardar` (confirmar selección).
 
-## 4 Pantalla de Vista de resumen
+### ⚙️ Funcionalidad
+El sistema utiliza interacciones táctiles simples:
+* **Selección:** Tocar un producto activa su contador.
+* **Modificación:** Se puede aumentar o disminuir la cantidad de cada ítem.
+* **Confirmación:** Al pulsar `Guardar`, los datos se transfieren a la pantalla anterior (*Creación de Pedido*), actualizando el total y la lista de ítems.
+
+---
+
+## 4. Pantalla de Vista de Resumen
+
 <img width="406" height="861" alt="app_resumenPedido" src="https://github.com/user-attachments/assets/3de7509b-0a73-4fbc-80e5-ecbfda34263e" />
 
-En esta pantalla lo primero que se ve es nombre de la mesa y la cantidad de productos que contiene, en la sección de abajo se especifican los productos, la cantidad y el precio del producto y a la derecha el precio total de ese producto. Abajo se verá el total de todo el pedido de la mesa. Por último esta el botón de volver que te permitirá volver a la Creación del pedido
+Esta vista actúa como el paso final de verificación antes de comprometer el pedido en el sistema.
 
-El único funcionamiento de esta vista es ver un resumen de la selección de productos para corroborar que todo este en orden y no falte nada antes de guardar el pedido, así en caso de que haya alguna errata o falte algo, es posible modificar el pedido
+### 📱 Explicación de la UI
+La información se presenta de forma desglosada para facilitar la lectura:
+* **Encabezado:** Nombre/Número de la mesa y cantidad total de ítems.
+* **Detalle de Línea:** Cada fila especifica: *Nombre del producto | Cantidad | Precio Unitario | Subtotal*.
+* **Totalizador:** Suma final del pedido en la parte inferior.
+* **Navegación:** Botón de `Volver` para realizar correcciones si fuera necesario.
 
-<img width="403" height="860" alt="app_confirmado" src="https://github.com/user-attachments/assets/35a82f6f-d611-472e-b08e-55b9e31aee5c" />
+### ⚙️ Funcionalidad
+El objetivo único de esta pantalla es la **auditoría del pedido**. Permite al usuario corroborar que no existen erratas, productos faltantes o cantidades incorrectas antes de guardar definitivamente. Si todo es correcto, el usuario confirma; de lo contrario, puede regresar para editar.
+
+> **Ejemplo de confirmación exitosa:**
+>
+> <img width="403" height="860" alt="app_confirmado" src="https://github.com/user-attachments/assets/35a82f6f-d611-472e-b08e-55b9e31aee5c" />
