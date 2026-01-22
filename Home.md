@@ -24,7 +24,7 @@ Accede rápidamente a las secciones principales de la documentación:
     * *Guía paso a paso, flujos de trabajo y explicación de la interfaz.*
 2.  **[📄 Preguntas Frecuentes](Preguntas-Frecuentes)**
     * *Resolución de dudas comunes y tips de uso.*
-3.  **[⚙️ Contacto y Soporte](Contacto-y-Soporte)**
+3.  **[⚙️ Contacto y Soporte](FAQ)**
     * *Canales de comunicación, reporte de bugs y asistencia técnica.*
 
 ---
