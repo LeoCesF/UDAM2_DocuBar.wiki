@@ -33,7 +33,7 @@ Accede rápidamente a las secciones principales de la documentación:
 
 Recursos adicionales y anexos del proyecto:
 
-* 🚀 **[Guía de Despliegue y Distribución](Guía de Despliegue)**
+* 🚀 **[Guía de Despliegue y Distribución](Guía de despliegue)**
   * *Instrucciones para la instalación en distintas plataformas (Android, iOS, Web, Windows).*
 
 * 💬 **[Opiniones sobre aplicaciones externas](Feedback)**
