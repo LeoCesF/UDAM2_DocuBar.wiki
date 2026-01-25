@@ -21,6 +21,7 @@ Las validaciones y avisos al usuario están bien situados, avisan al usuario cua
 
 Wiki
 Cuenta con una guía muy completa y detallada del proyecto, bien organizada y con una buena navegación, haciendo muy dinámico buscar la navegación y los contenido. Narra perfectamente el flujo de su aplicación y todo lo que se puede hacer, además de contar con un manual de usuario muy completo
-Despliegue
+
+Despliegue, su guía de despliegue es completa, explica a la perfección como poder desplegar la app sin problema ninguno
 
 ***
