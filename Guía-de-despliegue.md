@@ -1,67 +1,27 @@
-🚀 Guía de Despliegue y Distribución
+# 🚀 Guía de Despliegue y Distribución
 
-Esta sección detalla los pasos necesarios para generar los paquetes instalables de la aplicación para las diferentes plataformas soportadas.
+***
 
-    ⚠️ Nota sobre el Modo Release  
-    Para distribuir la aplicación a usuarios finales, siempre debemos compilar en modo Release.
-    El modo Release utiliza AOT (Ahead Of Time), elimina herramientas de depuración y optimiza tamaño y rendimiento del binario.
+## 🤖 1. Android: APK y AAB
+APK (Android Package)
 
-🔐 0. Seguridad y Claves de Firma (Importante)
-
-Para generar versiones Release, es necesario firmar la aplicación.
-Nunca subas archivos de claves o contraseñas al repositorio.
-🔸 Buenas Prácticas
-📁 Archivos Ignorados
-
-Asegúrate de que tu .gitignore incluya:
-Código
-
-*.jks
-*.keystore
-key.properties
-ios/Runner/ExportOptions.plist
-.env
-
-🔧 Configuración Android
-
-Crea un archivo local android/key.properties (no lo subas) con este contenido:
-properties
-
-storePassword=tu_password_del_store
-keyPassword=tu_password_de_la_llave
-keyAlias=tu_alias
-storeFile=../ubicacion_de_tu_keystore.jks
-
-🤖 1. Android: APK y AAB
-A. APK (Android Package)
-
-    Archivo instalable directamente en el dispositivo.
-
-    Ideal para QA, distribución manual o descarga directa.
+* Archivo instalable directamente en el dispositivo.
 
 ▶️ Comando
-bash
-
-flutter build apk --release
+bash flutter build apk --release
 
 📦 Ubicación
-Código
 
 build/app/outputs/flutter-apk/app-release.apk
 
-B. AAB (Android App Bundle)
+AAB (Android App Bundle)
 
-    Formato requerido por Google Play Store.
-
-    Google genera APKs optimizados desde este archivo.
+* Formato requerido por Google Play Store.
 
 ▶️ Comando
-bash
-
-flutter build appbundle --release
+bash flutter build appbundle --release
 
 📦 Ubicación
-Código
 
 build/app/outputs/bundle/release/app-release.aab
 
