@@ -10,7 +10,7 @@ Esta sección detalla los pasos necesarios para generar los paquetes instalables
 ## 🤖 Android: APK y AAB
 
 ### 1. APK (Android Package)
-[cite_start]Es el archivo instalable directamente en el dispositivo[cite: 28].
+[cite_start] Es el archivo instalable directamente en el dispositivo [cite: 28].
 * [cite_start]**Uso:** Ideal para instalar en móviles de prueba o descarga directa desde una web interna[cite: 31, 32].
 * **Comando:**
   ```bash
